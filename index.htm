@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<title>Pemesanan Tiket Kereta</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h2 class="title">🚆 Pemesanan Tiket Kereta</h2>
+
+<form>
+
+<label class="form-label">Nama</label>
+<input class="form-input" type="text" placeholder="Masukan Nama Sesuai KTP">
+
+<label class="form-label">Tanggal Berangkat</label>
+<input class="form-input" type="date">
+
+<label class="form-label">Jenis Kelamin</label>
+<input type="radio" name="jk" checked> Laki-laki
+<input type="radio" name="jk"> Perempuan
+
+<label class="form-label">Jenis Kursi</label>
+<select id="kursi" class="form-select">
+<option value="ekonomi">Ekonomi</option>
+<option value="bisnis">Bisnis</option>
+<option value="eksekutif">Eksekutif</option>
+</select>
+
+<label class="form-label">Harga</label>
+<input id="harga" class="form-input" readonly>
+
+<label class="form-label">Jumlah Penumpang</label>
+<input id="penumpang" type="number" value="0" class="form-input">
+
+<label class="form-label">Total Harga</label>
+<input id="total" class="form-input" readonly>
+
+<button type="button" id="hitung" class="btn btn-primary">
+Hitung Total Harga
+</button>
+
+<div class="checkbox">
+<input type="checkbox" id="persetujuan">
+Saya setuju dengan semua ketentuan
+</div>
+
+<button type="submit" id="pesan" class="btn btn-success">
+Pesan Tiket
+</button>
+
+<button type="reset" class="btn btn-reset">
+Batal
+</button>
+
+</form>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
